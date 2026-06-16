@@ -1,2 +1,23 @@
-# mini_bank_app.py
-Hello! This is my first project here! I learned a lot while writing this code and had even more fun. I'm happy that i can share it here&lt;3 see ya in future
+# Bank App
+
+Simple banking application written in Python.
+
+## Features
+
+- Registration
+- Login
+- Deposit
+- Withdraw
+- Loans
+- Loan repayment
+- Transaction history
+
+## Requirements
+
+- Python 3.13
+- pyfiglet
+
+## Run
+
+```bash
+python bank_app.py
